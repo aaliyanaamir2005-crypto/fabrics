@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1300">
+  <rect width="1000" height="1300" fill="#D8D2C5"/><rect x="70" y="80" width="860" height="1050" fill="#F6F3EC"/>
+  <path d="M120 155h760v800H120z" fill="#EFECE3"/><path d="M170 220h660v600H170z" fill="#4A4A46"/>
+  <g stroke="#F6F3EC" stroke-width="5" stroke-opacity=".7">
+    <path d="M205 245v550M245 245v550M285 245v550M325 245v550M365 245v550M405 245v550M445 245v550M485 245v550M525 245v550M565 245v550M605 245v550M645 245v550M685 245v550M725 245v550M765 245v550M805 245v550"/>
+  </g>
+  <g stroke="#141414" stroke-width="18" fill="none"><path d="M150 190h700M150 845h700M185 165v715M815 165v715"/><path d="M135 930h730M220 930v130M780 930v130"/></g>
+  <path d="M95 1140h810" stroke="#141414" stroke-width="5"/>
+  <g stroke="#141414" stroke-opacity=".25" stroke-width="3"><path d="M210 265h590M210 305h590M210 345h590M210 385h590M210 425h590M210 465h590M210 505h590M210 545h590M210 585h590M210 625h590M210 665h590M210 705h590M210 745h590"/></g>
+</svg>
