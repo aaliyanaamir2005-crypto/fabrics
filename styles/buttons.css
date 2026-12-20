@@ -1,0 +1,176 @@
+/* Shared button polish: keep every interactive control visually consistent. */
+button {
+  appearance: none;
+  -webkit-appearance: none;
+  background: transparent;
+  border-radius: 0;
+  cursor: pointer;
+  font-family: inherit;
+  margin: 0;
+  text-decoration: none;
+}
+
+button:disabled {
+  cursor: not-allowed;
+  opacity: 0.55;
+}
+
+.button,
+.filter-button,
+.text-link,
+.menu-toggle,
+.modal-close,
+.zoom-controls button {
+  transition:
+    background-color 180ms ease,
+    border-color 180ms ease,
+    color 180ms ease,
+    opacity 180ms ease,
+    transform 180ms ease;
+}
+
+.button {
+  gap: 8px;
+  letter-spacing: 0.01em;
+  line-height: 1;
+  min-width: 172px;
+  text-transform: none;
+}
+
+.button svg {
+  flex: 0 0 auto;
+  transition: transform 180ms ease;
+}
+
+.button:hover svg,
+.button:focus-visible svg,
+.text-link:hover svg,
+.text-link:focus-visible svg {
+  transform: translateX(3px);
+}
+
+.text-link,
+button.text-link {
+  background: transparent;
+  border-width: 0 0 1px;
+  border-style: solid;
+  border-radius: 0;
+  color: var(--obsidian);
+  cursor: pointer;
+  font-family: inherit;
+  line-height: 1.2;
+}
+
+.filter-button {
+  min-height: 36px;
+  line-height: 1;
+}
+
+.filter-button:focus-visible {
+  outline: 2px solid var(--ink-soft);
+  outline-offset: 2px;
+}
+
+.fabric-image-button {
+  appearance: none;
+  -webkit-appearance: none;
+  border: 0;
+  border-radius: 0;
+  color: inherit;
+  outline-offset: -3px;
+}
+
+.preview-link {
+  align-items: center;
+  display: inline-flex;
+  gap: 8px;
+  min-height: 32px;
+  padding: 0 0 7px;
+}
+
+.preview-link svg {
+  transition: transform 180ms ease;
+}
+
+.preview-link:hover svg,
+.preview-link:focus-visible svg {
+  transform: translateX(3px);
+}
+
+.menu-toggle {
+  align-items: center;
+  justify-content: center;
+  line-height: 1;
+  min-height: 40px;
+  min-width: 40px;
+}
+
+.modal-close {
+  align-items: center;
+  border: 1px solid transparent;
+  display: flex;
+  height: 42px;
+  justify-content: center;
+  width: 42px;
+}
+
+.modal-close:hover,
+.modal-close:focus-visible {
+  border-color: rgba(246, 243, 236, 0.65);
+  background: rgba(20, 20, 20, 0.2);
+}
+
+.zoom-controls {
+  gap: 3px;
+  padding: 5px;
+}
+
+.zoom-controls button {
+  appearance: none;
+  -webkit-appearance: none;
+  background: transparent;
+  border: 0;
+  border-bottom: 1px solid transparent;
+  color: inherit;
+  cursor: pointer;
+  height: 34px;
+  min-width: 38px;
+  padding: 0 8px;
+}
+
+.zoom-controls button[aria-pressed="true"] {
+  background: var(--linen);
+  color: var(--obsidian);
+}
+
+.zoom-controls button:hover:not([aria-pressed="true"]) {
+  background: rgba(246, 243, 236, 0.14);
+}
+
+.form-footer .button {
+  flex: 0 0 auto;
+}
+
+@media (max-width: 760px) {
+  .button {
+    min-height: 46px;
+    min-width: 164px;
+    padding: 0 16px;
+  }
+
+  .filter-list {
+    gap: 4px;
+  }
+
+  .filter-button {
+    min-height: 38px;
+  }
+
+  .form-footer {
+    align-items: stretch;
+  }
+
+  .form-footer .button {
+    width: 100%;
+  }
+}

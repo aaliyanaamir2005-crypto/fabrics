@@ -6,6 +6,7 @@ import "@fortawesome/fontawesome-svg-core/styles.css";
 import "@fontsource-variable/cormorant-garamond";
 import "@fontsource-variable/plus-jakarta-sans";
 import "../styles/globals.css";
+import "../styles/buttons.css";
 
 config.autoAddCss = false;
 
